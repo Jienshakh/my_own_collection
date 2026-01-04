@@ -1,0 +1,30 @@
+{
+ "collection_info": {
+  "namespace": "jienshakh",
+  "name": "my_own_module",
+  "version": "1.0.0",
+  "authors": [
+   "Jienshakh Odinaev"
+  ],
+  "readme": "README.md",
+  "tags": [],
+  "description": "Create file with content in pointed directory",
+  "license": [
+   "GPL-2.0-or-later"
+  ],
+  "license_file": null,
+  "dependencies": {},
+  "repository": "https://github.com/Jienshakh/my_own_collection",
+  "documentation": "http://docs.example.com",
+  "homepage": "http://example.com",
+  "issues": "http://example.com/issue/tracker"
+ },
+ "file_manifest_file": {
+  "name": "FILES.json",
+  "ftype": "file",
+  "chksum_type": "sha256",
+  "chksum_sha256": "bec4d3625afd20f084b4219cc6f597d5f7f1ea209bd5df2117a1d5beb2bfc3c5",
+  "format": 1
+ },
+ "format": 1
+}
